@@ -1,0 +1,6 @@
+[
+  {"id":"berkshire","name":"Berkshire Hathaway","person":"Institutional investment team","cik":"1067983","reference_code":"BRK","note":"Institutional filing entity; not Warren Buffett's personal brokerage account.","source_url":"https://www.berkshirehathaway.com/"},
+  {"id":"pershing","name":"Pershing Square Capital Management","person":"Bill Ackman","cik":"1336528","reference_code":"psc","note":"The 13F filer can cover multiple managed vehicles; PSH performance is not the return of this entire disclosed book.","source_url":"https://pershingsquareholdings.com/"},
+  {"id":"greenlight","name":"Greenlight Capital","person":"David Einhorn","cik":"1079114","reference_code":"GLRE","note":"Reported fund performance includes exposures absent from a 13F long-stock table.","source_url":"https://www.greenlightcapital.com/"},
+  {"id":"thirdpoint","name":"Third Point","person":"Daniel Loeb","cik":"1040273","reference_code":"TP","note":"Offshore Fund returns and the institutional 13F aggregate are different reporting scopes.","source_url":"https://www.thirdpoint.com/"}
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "manager_id": "pershing",
+    "vehicle": "Pershing Square Holdings NAV",
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31",
+    "return_pct": 10.2,
+    "metric": "fund_nav_return",
+    "currency": "USD",
+    "fee_basis": "net",
+    "source_url": "https://pershingsquareholdings.com/wp-content/uploads/2025/07/Pershing-Square-Holdings-Ltd.-2024-Annual-Report-1.pdf",
+    "source_note": "Manager-published annual NAV per-share return, including dividends and net of fees. Filer scope differs from this vehicle."
+  },
+  {
+    "manager_id": "pershing",
+    "vehicle": "Pershing Square Holdings NAV",
+    "start_date": "2025-01-01",
+    "end_date": "2025-12-31",
+    "return_pct": 20.9,
+    "metric": "fund_nav_return",
+    "currency": "USD",
+    "fee_basis": "net",
+    "source_url": "https://assets.pershingsquareholdings.com/wp-content/uploads/2026/02/18175039/Pershing-Square-Holdings-Ltd.-2025-Annual-Report.pdf",
+    "source_note": "Manager-published annual NAV per-share return, including dividends and net of fees. Filer scope differs from this vehicle."
+  },
+  {
+    "manager_id": "greenlight",
+    "vehicle": "Greenlight Capital Partnerships",
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31",
+    "return_pct": 7.2,
+    "metric": "fund_nav_return",
+    "currency": "USD",
+    "fee_basis": "net",
+    "source_url": "https://imonkey-files.s3-us-west-1.amazonaws.com/Greenlight%20Capital%20Q4%202024%20Letter.pdf",
+    "source_note": "Manager-authored investor letter hosted on a third-party mirror. Net of fees and expenses; not independently audited here."
+  },
+  {
+    "manager_id": "greenlight",
+    "vehicle": "Greenlight Capital Partnerships",
+    "start_date": "2025-01-01",
+    "end_date": "2025-12-31",
+    "return_pct": 9.0,
+    "metric": "fund_nav_return",
+    "currency": "USD",
+    "fee_basis": "net",
+    "source_url": "https://imonkey-files.s3-us-west-1.amazonaws.com/2025-24-Greenlight%20Qlet.pdf",
+    "source_note": "Manager-authored investor letter hosted on a third-party mirror. Net of fees and expenses; not independently audited here."
+  },
+  {
+    "manager_id": "thirdpoint",
+    "vehicle": "Third Point Offshore Fund",
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31",
+    "return_pct": 24.2,
+    "metric": "fund_nav_return",
+    "currency": "USD",
+    "fee_basis": "net",
+    "source_url": "https://assets.thirdpointlimited.com/f/166217/x/bc70b1b6dc/third-point-q4-2024-investor-letter_tpil.pdf",
+    "source_note": "Manager-published full-year net return. No verified full-year 2025 figure seeded."
+  },
+  {
+    "manager_id": "berkshire",
+    "vehicle": "Berkshire Hathaway per-share market value",
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31",
+    "return_pct": 25.5,
+    "metric": "share_price_return",
+    "currency": "USD",
+    "fee_basis": "not_applicable",
+    "source_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+    "source_note": "Annual change in Berkshire per-share market value. Not investment-book returns or personal profits; kept separate from fund NAV rankings."
+  },
+  {
+    "manager_id": "berkshire",
+    "vehicle": "Berkshire Hathaway per-share market value",
+    "start_date": "2025-01-01",
+    "end_date": "2025-12-31",
+    "return_pct": 10.9,
+    "metric": "share_price_return",
+    "currency": "USD",
+    "fee_basis": "not_applicable",
+    "source_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+    "source_note": "Annual change in Berkshire per-share market value. Not investment-book returns or personal profits; kept separate from fund NAV rankings."
+  }
+]

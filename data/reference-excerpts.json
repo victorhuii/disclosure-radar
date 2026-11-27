@@ -1,0 +1,290 @@
+[
+  {
+    "manager_id": "berkshire",
+    "provider": "dataroma_reference",
+    "coverage": "partial",
+    "period_end": "2026-09-30",
+    "filing_date": null,
+    "source_url": "https://www.dataroma.com/m/holdings.php?m=BRK",
+    "accession": null,
+    "holdings": [
+      {
+        "key": "symbol:AAPL",
+        "cusip": null,
+        "ticker": "AAPL",
+        "issuer": "Apple Inc.",
+        "share_class": null,
+        "quantity": "227917808",
+        "value_usd": "75901188000",
+        "weight_pct": 24.95,
+        "reported_activity": null
+      },
+      {
+        "key": "symbol:AXP",
+        "cusip": null,
+        "ticker": "AXP",
+        "issuer": "American Express",
+        "share_class": null,
+        "quantity": "151610700",
+        "value_usd": "46104814000",
+        "weight_pct": 15.16,
+        "reported_activity": null
+      },
+      {
+        "key": "symbol:KO",
+        "cusip": null,
+        "ticker": "KO",
+        "issuer": "Coca Cola Co.",
+        "share_class": null,
+        "quantity": "400000000",
+        "value_usd": "34432001000",
+        "weight_pct": 11.32,
+        "reported_activity": null
+      },
+      {
+        "key": "symbol:DAL",
+        "cusip": null,
+        "ticker": "DAL",
+        "issuer": "Delta Air Lines Inc.",
+        "share_class": null,
+        "quantity": "64450000",
+        "value_usd": "5378997000",
+        "weight_pct": 1.77,
+        "reported_activity": "Add 12.44%"
+      },
+      {
+        "key": "symbol:LEN",
+        "cusip": null,
+        "ticker": "LEN",
+        "issuer": "Lennar Corp.",
+        "share_class": null,
+        "quantity": "26034436",
+        "value_usd": "2124150000",
+        "weight_pct": 0.7,
+        "reported_activity": "Add 98.56%"
+      }
+    ],
+    "total_value_usd": null,
+    "reported_positions": 30,
+    "weight_basis": "Provider-reported stock-portfolio weights; excerpt is not renormalized",
+    "source_sha256": "9ad77db084cffd7c0122426d66a4c6ada1c08f273b18dd7376316b12d396a95f",
+    "retrieved_at": "2026-11-27T12:09:40.481340+00:00",
+    "note": "Small attributed secondary-source excerpt. Activity labels come from the provider, not verified execution records. Exact filing and trade dates unavailable."
+  },
+  {
+    "manager_id": "pershing",
+    "provider": "dataroma_reference",
+    "coverage": "partial",
+    "period_end": "2026-09-30",
+    "filing_date": null,
+    "source_url": "https://www.dataroma.com/m/holdings.php?m=psc",
+    "accession": null,
+    "holdings": [
+      {
+        "key": "symbol:PS",
+        "cusip": null,
+        "ticker": "PS",
+        "issuer": "Pershing Square Inc.",
+        "share_class": null,
+        "quantity": "184289699",
+        "value_usd": "10309166000",
+        "weight_pct": 33.48,
+        "reported_activity": null
+      },
+      {
+        "key": "symbol:UBER",
+        "cusip": null,
+        "ticker": "UBER",
+        "issuer": "Uber Technologies Inc.",
+        "share_class": null,
+        "quantity": "34268279",
+        "value_usd": "2347720000",
+        "weight_pct": 7.62,
+        "reported_activity": "Reduce 0.17%"
+      },
+      {
+        "key": "symbol:AMZN",
+        "cusip": null,
+        "ticker": "AMZN",
+        "issuer": "Amazon.com Inc.",
+        "share_class": null,
+        "quantity": "8505779",
+        "value_usd": "2119215000",
+        "weight_pct": 6.88,
+        "reported_activity": "Reduce 0.68%"
+      },
+      {
+        "key": "symbol:NFLX",
+        "cusip": null,
+        "ticker": "NFLX",
+        "issuer": "Netflix Inc.",
+        "share_class": null,
+        "quantity": "15412744",
+        "value_usd": "1072419000",
+        "weight_pct": 3.48,
+        "reported_activity": "Add 17.82%"
+      },
+      {
+        "key": "symbol:ICE",
+        "cusip": null,
+        "ticker": "ICE",
+        "issuer": "Intercontinental Exchange Inc.",
+        "share_class": null,
+        "quantity": "6635899",
+        "value_usd": "1008856000",
+        "weight_pct": 3.28,
+        "reported_activity": "Buy"
+      }
+    ],
+    "total_value_usd": null,
+    "reported_positions": 16,
+    "weight_basis": "Provider-reported stock-portfolio weights; excerpt is not renormalized",
+    "source_sha256": "30b60aad54e8c6aaec6b48c91efbbba7478b650886ef5281d09246607ac8f702",
+    "retrieved_at": "2026-11-27T12:09:41.427059+00:00",
+    "note": "Small attributed secondary-source excerpt. Activity labels come from the provider, not verified execution records. Exact filing and trade dates unavailable."
+  },
+  {
+    "manager_id": "greenlight",
+    "provider": "dataroma_reference",
+    "coverage": "partial",
+    "period_end": "2026-09-30",
+    "filing_date": null,
+    "source_url": "https://www.dataroma.com/m/holdings.php?m=GLRE",
+    "accession": null,
+    "holdings": [
+      {
+        "key": "symbol:GRBK",
+        "cusip": null,
+        "ticker": "GRBK",
+        "issuer": "Green Brick Partners",
+        "share_class": null,
+        "quantity": "9467383",
+        "value_usd": "625889000",
+        "weight_pct": 17.61,
+        "reported_activity": null
+      },
+      {
+        "key": "symbol:FLR",
+        "cusip": null,
+        "ticker": "FLR",
+        "issuer": "Fluor Corp.",
+        "share_class": null,
+        "quantity": "4607666",
+        "value_usd": "220615000",
+        "weight_pct": 6.21,
+        "reported_activity": "Reduce 1.10%"
+      },
+      {
+        "key": "symbol:CNR",
+        "cusip": null,
+        "ticker": "CNR",
+        "issuer": "Core Natural Resources Inc.",
+        "share_class": null,
+        "quantity": "2255990",
+        "value_usd": "193654000",
+        "weight_pct": 5.45,
+        "reported_activity": "Reduce 1.19%"
+      },
+      {
+        "key": "symbol:VGNT",
+        "cusip": null,
+        "ticker": "VGNT",
+        "issuer": "Versigent Plc",
+        "share_class": null,
+        "quantity": "3220500",
+        "value_usd": "144729000",
+        "weight_pct": 4.07,
+        "reported_activity": "Add 41.40%"
+      },
+      {
+        "key": "symbol:PCG",
+        "cusip": null,
+        "ticker": "PCG",
+        "issuer": "PG&E Corp.",
+        "share_class": null,
+        "quantity": "10000000",
+        "value_usd": "122500000",
+        "weight_pct": 3.45,
+        "reported_activity": "Add 50.76%"
+      }
+    ],
+    "total_value_usd": null,
+    "reported_positions": 45,
+    "weight_basis": "Provider-reported stock-portfolio weights; excerpt is not renormalized",
+    "source_sha256": "e678dd26dc81a4469086a47d07a898ca2d1080a08336cf8735dedd2693e30db9",
+    "retrieved_at": "2026-11-27T12:09:42.437202+00:00",
+    "note": "Small attributed secondary-source excerpt. Activity labels come from the provider, not verified execution records. Exact filing and trade dates unavailable."
+  },
+  {
+    "manager_id": "thirdpoint",
+    "provider": "dataroma_reference",
+    "coverage": "partial",
+    "period_end": "2026-09-30",
+    "filing_date": null,
+    "source_url": "https://www.dataroma.com/m/holdings.php?m=TP",
+    "accession": null,
+    "holdings": [
+      {
+        "key": "symbol:META",
+        "cusip": null,
+        "ticker": "META",
+        "issuer": "Meta Platforms Inc.",
+        "share_class": null,
+        "quantity": "655000",
+        "value_usd": "474993000",
+        "weight_pct": 10.66,
+        "reported_activity": "Buy"
+      },
+      {
+        "key": "symbol:UNM",
+        "cusip": null,
+        "ticker": "UNM",
+        "issuer": "Unum Group",
+        "share_class": null,
+        "quantity": "5000000",
+        "value_usd": "438650000",
+        "weight_pct": 9.84,
+        "reported_activity": "Buy"
+      },
+      {
+        "key": "symbol:NVDA",
+        "cusip": null,
+        "ticker": "NVDA",
+        "issuer": "NVIDIA Corp.",
+        "share_class": null,
+        "quantity": "1500000",
+        "value_usd": "342570000",
+        "weight_pct": 7.69,
+        "reported_activity": "Buy"
+      },
+      {
+        "key": "symbol:CRH",
+        "cusip": null,
+        "ticker": "CRH",
+        "issuer": "CRH plc",
+        "share_class": null,
+        "quantity": "2840000",
+        "value_usd": "235152000",
+        "weight_pct": 5.28,
+        "reported_activity": "Add 29.38%"
+      },
+      {
+        "key": "symbol:XYZ",
+        "cusip": null,
+        "ticker": "XYZ",
+        "issuer": "Block Inc.",
+        "share_class": null,
+        "quantity": "3180000",
+        "value_usd": "233825000",
+        "weight_pct": 5.25,
+        "reported_activity": "Add 24.27%"
+      }
+    ],
+    "total_value_usd": null,
+    "reported_positions": 34,
+    "weight_basis": "Provider-reported stock-portfolio weights; excerpt is not renormalized",
+    "source_sha256": "684a6b72dd5b48a71ec0156229e4a60ed8701c11e86b731b0e88ea23828ddef8",
+    "retrieved_at": "2026-11-27T12:09:43.446108+00:00",
+    "note": "Small attributed secondary-source excerpt. Activity labels come from the provider, not verified execution records. Exact filing and trade dates unavailable."
+  }
+]
