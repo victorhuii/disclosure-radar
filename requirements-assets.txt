@@ -1,0 +1,2 @@
+# Optional: only for regenerating portfolio figures, not for running the app.
+matplotlib==3.11.2
