@@ -1,0 +1,32 @@
+{
+  "repo": "disclosure-radar",
+  "title": "Disclosure Radar",
+  "summary": "Source-aware institutional and insider disclosure research with explicit reporting dates and comparable return groups.",
+  "image": "docs/assets/disclosure-timing.png",
+  "image_kind": "Generated result figure",
+  "architecture": "docs/ARCHITECTURE.md",
+  "portfolio": "docs/PORTFOLIO.md",
+  "ownership": "Original implementation",
+  "evidence": "Sourced partial excerpts; disclosure delays and missing dates remain visible.",
+  "limitation": "Delayed and partial public disclosures; no inferred real-time trades or verified personal profits.",
+  "output": "site",
+  "deployment_doc": "docs/DEPLOYMENT.md",
+  "decisions_doc": "docs/DECISIONS.md",
+  "decisions": [
+    [
+      "Separate reporting, filing and retrieval dates",
+      "Represent the delay between an economic position and a public observation.",
+      "A filing is not a real-time purchase feed."
+    ],
+    [
+      "Compare returns only within compatible groups",
+      "Keep period, currency and measurement-basis differences visible.",
+      "Incomplete reported performance cannot identify the most profitable trader."
+    ],
+    [
+      "Partial excerpts with source links",
+      "Make a small reproducible local example inspectable.",
+      "Missing rows cannot imply full-portfolio exits, additions or consensus."
+    ]
+  ]
+}
