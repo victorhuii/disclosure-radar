@@ -1,5 +1,13 @@
 # Disclosure Radar
 
+<!-- project-navigation:start -->
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+<!-- project-navigation:end -->
+
+![Disclosure Radar — generated result figure](docs/assets/disclosure-timing.png)
+
+*Generated result figure. Existing project evidence; this is not a browser screenshot.*
+
 A local dashboard for institutional stock disclosures, reported insider transactions, and comparable historical investment returns.
 
 [Portfolio case study](docs/PORTFOLIO.md) · [Data methodology](docs/METHODOLOGY.md) · [Verification](docs/STATUS.md)
