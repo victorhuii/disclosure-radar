@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 
 from radar.parsers import parse_13f,parse_form4
 from radar.performance import read_csv,FIELDS,groups
-from radar.providers import Sources,SourceError,now
+from radar.providers import Sources,SourceError,AmendmentError,now
 from radar.store import Store,ROOT
 
 class Application:
@@ -56,14 +56,20 @@ class Application:
             for manager in self.store.managers():
                 if self.stop.is_set():break
                 status=dict(checked_at=now(),sec='not_checked',reference='not_checked',notes=[])
+                previous=self.store.state()['statuses'].get(manager['id'],{})
+                for flag in ('holdings_review_required','transactions_review_required'):
+                    if previous.get(flag):status[flag]=True
                 official=False
                 try:
                     snapshots,transactions,notes=self.sources.sec(manager)
                     for item in snapshots:self.store.ingest(item)
                     self.store.add_transactions(transactions);status['notes'].extend(notes)
+                    status['holdings_review_required']=False
+                    status['transactions_review_required']=any('Form 4 amendment' in n for n in notes)
                     status['sec']='ok';official=bool(snapshots)
                 except (SourceError,ValueError,KeyError,UnicodeError) as exc:
                     status['sec']='unavailable';status['notes'].append('SEC: '+str(exc))
+                    if isinstance(exc,AmendmentError):status['holdings_review_required']=True
                 if not official and manager.get('reference_code'):
                     try:
                         cached=self.reference_cache.get(manager['id'])
@@ -85,6 +91,13 @@ class Application:
 
     def state(self):
         state=self.store.state()
+        review_ids={mid for mid,s in state['statuses'].items() if s.get('holdings_review_required')}
+        for mid in review_ids:
+            if mid in state['snapshots']:
+                state['snapshots'][mid]['review_required']=True
+        state['changes']=[c for c in state['changes'] if c['manager_id'] not in review_ids]
+        blocked_ciks={m['cik'] for m in state['managers'] if state['statuses'].get(m['id'],{}).get('transactions_review_required')}
+        state['transactions']=[r for r in state['transactions'] if not any(o['cik'] in blocked_ciks for o in r['owners'])]
         with self.lock:sync=dict(self.sync)
         state.update(performance_groups=groups(state['performance']),sync=sync,network_enabled=self.network,refresh_interval_seconds=self.interval,
                      limitations=['Public filings are delayed disclosures, not real-time trades.',

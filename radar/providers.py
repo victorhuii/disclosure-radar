@@ -17,6 +17,7 @@ USER_AGENT='DisclosureRadar/0.1 (project: https://github.com/victorhuii/disclosu
 def now():return datetime.now(timezone.utc).isoformat()
 
 class SourceError(RuntimeError):pass
+class AmendmentError(SourceError):pass
 
 class Client:
     def __init__(self,transport=None,interval=1.0):
@@ -155,7 +156,7 @@ class Sources:
         snapshots=[]
         for f in originals[:2]:
             if f['period_end'] in amendments:
-                raise SourceError('13F amendment detected; automatic period comparison is withheld pending review')
+                raise AmendmentError('13F amendment detected; automatic period comparison is withheld pending review')
             found=False
             for url,content in self.documents(manager,f):
                 if local(xml(content).tag)=='informationTable':

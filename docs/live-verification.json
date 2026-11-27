@@ -1,0 +1,77 @@
+{
+  "verification": "live connector refresh; not a browser test",
+  "finished_at": "2026-11-27T12:20:39.598203+00:00",
+  "error": null,
+  "statuses": {
+    "berkshire": {
+      "checked_at": "2026-11-27T12:20:35.449606+00:00",
+      "sec": "unavailable",
+      "reference": "ok",
+      "notes": [
+        "SEC: source returned HTTP 403; cached data is retained"
+      ]
+    },
+    "greenlight": {
+      "checked_at": "2026-11-27T12:20:36.646840+00:00",
+      "sec": "unavailable",
+      "reference": "ok",
+      "notes": [
+        "SEC: SEC access blocked; one-hour retry cooldown is active"
+      ]
+    },
+    "pershing": {
+      "checked_at": "2026-11-27T12:20:37.606968+00:00",
+      "sec": "unavailable",
+      "reference": "ok",
+      "notes": [
+        "SEC: SEC access blocked; one-hour retry cooldown is active"
+      ]
+    },
+    "thirdpoint": {
+      "checked_at": "2026-11-27T12:20:38.603679+00:00",
+      "sec": "unavailable",
+      "reference": "ok",
+      "notes": [
+        "SEC: SEC access blocked; one-hour retry cooldown is active"
+      ]
+    }
+  },
+  "snapshots": [
+    {
+      "manager_id": "berkshire",
+      "provider": "dataroma_reference",
+      "period_end": "2026-09-30",
+      "filing_date": null,
+      "retrieved_at": "2026-11-27T12:20:36.643236+00:00",
+      "coverage": "partial",
+      "position_count": 5
+    },
+    {
+      "manager_id": "greenlight",
+      "provider": "dataroma_reference",
+      "period_end": "2026-09-30",
+      "filing_date": null,
+      "retrieved_at": "2026-11-27T12:20:37.604078+00:00",
+      "coverage": "partial",
+      "position_count": 5
+    },
+    {
+      "manager_id": "pershing",
+      "provider": "dataroma_reference",
+      "period_end": "2026-09-30",
+      "filing_date": null,
+      "retrieved_at": "2026-11-27T12:20:38.598518+00:00",
+      "coverage": "partial",
+      "position_count": 5
+    },
+    {
+      "manager_id": "thirdpoint",
+      "provider": "dataroma_reference",
+      "period_end": "2026-09-30",
+      "filing_date": null,
+      "retrieved_at": "2026-11-27T12:20:39.594805+00:00",
+      "coverage": "partial",
+      "position_count": 5
+    }
+  ]
+}

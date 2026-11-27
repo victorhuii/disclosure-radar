@@ -93,7 +93,7 @@ class ProviderTests(unittest.TestCase):
 
 class RankingStoreTests(unittest.TestCase):
     def setUp(self):
-        self.tmp=tempfile.TemporaryDirectory();self.store=Store(self.tmp.name+'/radar.db')
+        self.tmp=tempfile.TemporaryDirectory();self.store=Store(self.tmp.name+'/radar.db',seed=False)
     def tearDown(self):self.tmp.cleanup()
 
     def test_performance_groups_never_mix_metrics_periods_or_fees(self):

@@ -11,7 +11,7 @@ from radar.providers import now
 ROOT=Path(__file__).resolve().parents[1]
 
 class Store:
-    def __init__(self,path):
+    def __init__(self,path,seed=True):
         self.path=Path(path);self.path.parent.mkdir(parents=True,exist_ok=True);self.lock=threading.RLock()
         with self.db() as db:
             db.executescript('''
@@ -26,11 +26,11 @@ class Store:
             for manager in json.loads((ROOT/'data/managers.json').read_text()):
                 db.execute('INSERT OR IGNORE INTO managers VALUES(?,?)',(manager['id'],json.dumps(manager)))
         self.performance(json.loads((ROOT/'data/performance.json').read_text()),replace=False)
-        seed=ROOT/'data/reference-excerpts.json'
-        if seed.exists():
+        seed_file=ROOT/'data/reference-excerpts.json'
+        if seed and seed_file.exists():
             with self.db() as db:count=db.execute('SELECT count(*) FROM snapshots').fetchone()[0]
             if count==0:
-                for snapshot in json.loads(seed.read_text()):self.ingest(snapshot)
+                for snapshot in json.loads(seed_file.read_text()):self.ingest(snapshot)
 
     @contextmanager
     def db(self):
